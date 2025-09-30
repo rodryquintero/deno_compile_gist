@@ -8,18 +8,18 @@
     },
   },
   "packages": {
-    "@duckdb/node-api": ["@duckdb/node-api@1.2.0-alpha.14", "", { "dependencies": { "@duckdb/node-bindings": "1.2.0-alpha.14" } }, "sha512-emLbLac4DuKbQO4q3Aafsn//OQbe8lMiLxxzgKPz/tgRzyOWYdiowissfWwVbhJ/JNy8Us5W+oFcGRSUWm7saA=="],
+    "@duckdb/node-api": ["@duckdb/node-api@1.2.0-alpha.15", "", { "dependencies": { "@duckdb/node-bindings": "1.2.0-alpha.15" } }, "sha512-XFnBcl3qe9FwFXAxHriGB59VbEpu3a7Xk7JSYCQI+N7i40O0FyEplgLxlkJKjSoKAlMJyA64MhBF6HbBCRMoCg=="],
 
-    "@duckdb/node-bindings": ["@duckdb/node-bindings@1.2.0-alpha.14", "", { "optionalDependencies": { "@duckdb/node-bindings-darwin-arm64": "1.2.0-alpha.14", "@duckdb/node-bindings-darwin-x64": "1.2.0-alpha.14", "@duckdb/node-bindings-linux-arm64": "1.2.0-alpha.14", "@duckdb/node-bindings-linux-x64": "1.2.0-alpha.14", "@duckdb/node-bindings-win32-x64": "1.2.0-alpha.14" } }, "sha512-S6L2JRnuC6yqMYgPUW81fnpFEMtbnFBHil/hXafAMKlZs3093NNAKTikU2H1sMQVDUKhAluPOaJ2AAs1k1Ixbw=="],
+    "@duckdb/node-bindings": ["@duckdb/node-bindings@1.2.0-alpha.15", "", { "optionalDependencies": { "@duckdb/node-bindings-darwin-arm64": "1.2.0-alpha.15", "@duckdb/node-bindings-darwin-x64": "1.2.0-alpha.15", "@duckdb/node-bindings-linux-arm64": "1.2.0-alpha.15", "@duckdb/node-bindings-linux-x64": "1.2.0-alpha.15", "@duckdb/node-bindings-win32-x64": "1.2.0-alpha.15" } }, "sha512-HJYfXbMaFRMkOI2dCxgBo9gMeXoe+BlieCI19U2f9fdrwWU2/nwAPHYxvtJJBPJ33eHCzA1ubJBtLsmXXujZSQ=="],
 
-    "@duckdb/node-bindings-darwin-arm64": ["@duckdb/node-bindings-darwin-arm64@1.2.0-alpha.14", "", { "os": "darwin", "cpu": "arm64" }, "sha512-DUnWLs+r5ePntaxld+mk/lxDwIT8PBrXY8yMnzb5HTWSFdcHWF2UIeuMhLFgVcyQnm7r5pRjd36XeffMQPVFGQ=="],
+    "@duckdb/node-bindings-darwin-arm64": ["@duckdb/node-bindings-darwin-arm64@1.2.0-alpha.15", "", { "os": "darwin", "cpu": "arm64" }, "sha512-gcUI8e7x55Kh3T5ir5s91IqlsCgkKSsyEfDfPKW0w4PHctgKlod76uoBZMbmtx1vrFSW8ml1vLddWVOYDZH53g=="],
 
-    "@duckdb/node-bindings-darwin-x64": ["@duckdb/node-bindings-darwin-x64@1.2.0-alpha.14", "", { "os": "darwin", "cpu": "x64" }, "sha512-RqzFF/4yZseNAK6dv3kNL+YUgkTsqFrLTAmgG65YTN8YWHv5VYBtb9NKETb5gZi9GVQ4+d5cc5tuKOXXPRhB3w=="],
+    "@duckdb/node-bindings-darwin-x64": ["@duckdb/node-bindings-darwin-x64@1.2.0-alpha.15", "", { "os": "darwin", "cpu": "x64" }, "sha512-rzx37eaeN4xKN7S06lES2lrT3mD8YHJq5l1pk8b0OevUa8WO5LW/kW3KrX2pkGqWq4E5b2MVLwH5Yhv6MN00jg=="],
 
-    "@duckdb/node-bindings-linux-arm64": ["@duckdb/node-bindings-linux-arm64@1.2.0-alpha.14", "", { "os": "linux", "cpu": "arm64" }, "sha512-1EcGTDiwtas0eJeFWmzZsKqHCDBrt1TBPnL2il9s9mKYYcbBYkwtsVCgtO5BH8XmgNEM4WxVfGtR6KwJ90ymoA=="],
+    "@duckdb/node-bindings-linux-arm64": ["@duckdb/node-bindings-linux-arm64@1.2.0-alpha.15", "", { "os": "linux", "cpu": "arm64" }, "sha512-fPDSjLa1CLJ8Wydbfoc/Mwxs8z0+/xSCfkFml1/mI9u+qXqXj00Sccyjxufm5oy3kqiyvGc5dPygGKN5OuXwaA=="],
 
-    "@duckdb/node-bindings-linux-x64": ["@duckdb/node-bindings-linux-x64@1.2.0-alpha.14", "", { "os": "linux", "cpu": "x64" }, "sha512-B9EfSZosrMhFVdgi3WKV854Vj8tnE4ywW3aXqNQ73qLZ4gBnKdiZYXdpt9Eed4qJv4cvQ4PWege3TThD/SOv8A=="],
+    "@duckdb/node-bindings-linux-x64": ["@duckdb/node-bindings-linux-x64@1.2.0-alpha.15", "", { "os": "linux", "cpu": "x64" }, "sha512-Fl4MKgpwBw9SKhci3EXnOKGBxcZw6nwSg481FkqPH3cMe2Qu6AbVhORVSgoacIWFQe7srVbd37fWKd+uM1bvqg=="],
 
-    "@duckdb/node-bindings-win32-x64": ["@duckdb/node-bindings-win32-x64@1.2.0-alpha.14", "", { "os": "win32", "cpu": "x64" }, "sha512-v565LwMjVoV4Tn/D2RazmQhesKnl3cUHO/VXP1gS46sLsEdXMkNjDUNa4RiGy0LCWT+SPKsaAex8BJoPHXVTMg=="],
+    "@duckdb/node-bindings-win32-x64": ["@duckdb/node-bindings-win32-x64@1.2.0-alpha.15", "", { "os": "win32", "cpu": "x64" }, "sha512-OueDaXe+zalmTz4Qiy6hfNkRIzVkOxLZj+l6OqsAx040hJVUCy8yDqRq1J7a1IzfiEobxBU4WBWGQEEyva/TqA=="],
   }
 }
